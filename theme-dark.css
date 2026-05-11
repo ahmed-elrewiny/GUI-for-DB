@@ -1,0 +1,119 @@
+﻿.root {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #060814 0%, #111827 100%);
+    -fx-text-fill: #e5e7eb;
+}
+
+.dashboard-root {
+    -fx-background-color: transparent;
+}
+
+.header-bar {
+    -fx-background-color: rgba(15, 23, 42, 0.96);
+}
+
+.sidebar {
+    -fx-background-color: rgba(15, 23, 42, 0.96);
+    -fx-border-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-button {
+    -fx-text-fill: #d1d5db;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-button.active {
+    -fx-background-color: rgba(59, 130, 246, 0.18);
+}
+
+.page-container {
+    -fx-background-color: rgba(15, 23, 42, 0.94);
+}
+
+.form-field,
+.search-field,
+.combo-box,
+.date-picker,
+.text-area {
+    -fx-background-color: rgba(255, 255, 255, 0.04);
+    -fx-border-color: rgba(148, 163, 184, 0.16);
+    -fx-text-fill: #e5e7eb;
+}
+
+.form-field:focused,
+.search-field:focused,
+.combo-box:focused,
+.date-picker:focused,
+.text-area:focused {
+    -fx-border-color: rgba(59, 130, 246, 0.9);
+    -fx-effect: dropshadow(three-pass-box, rgba(59, 130, 246, 0.16), 10, 0, 0, 0);
+}
+
+.top-search-field {
+    -fx-background-color: rgba(255, 255, 255, 0.08);
+    -fx-text-fill: #e5e7eb;
+}
+
+.top-search-field .text {
+    -fx-fill: #e5e7eb;
+}
+
+.secondary-button {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-text-fill: #e5e7eb;
+    -fx-border-color: rgba(255, 255, 255, 0.14);
+}
+
+.action-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #3b82f6, #6366f1);
+}
+
+.action-button.delete-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #ef4444, #f97316);
+}
+
+.action-button.refresh-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #0ea5e9, #38bdf8);
+}
+
+.data-table {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: rgba(255, 255, 255, 0.05);
+}
+
+.table-view .column-header,
+.table-view .column-header .label {
+    -fx-text-fill: #cbd5e1;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: rgba(255, 255, 255, 0.02);
+}
+
+.table-row-cell:even {
+    -fx-background-color: rgba(255, 255, 255, 0.01);
+}
+
+.table-row-cell:hover {
+    -fx-background-color: rgba(59, 130, 246, 0.16);
+}
+
+.table-row-cell:selected {
+    -fx-background-color: rgba(59, 130, 246, 0.22);
+}
+
+.stat-card,
+.mini-card,
+.activity-panel {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.95));
+}
+
+.dialog-pane {
+    -fx-background-color: rgba(15, 23, 42, 0.98);
+    -fx-border-color: rgba(148, 163, 184, 0.24);
+}

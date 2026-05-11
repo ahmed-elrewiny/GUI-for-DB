@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="rentalsystem.controller.DashboardHomeController" styleClass="content-root">
+    <children>
+        <VBox styleClass="page-container" spacing="24" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0">
+            <padding>
+                <Insets top="18" right="18" bottom="18" left="18" />
+            </padding>
+            <children>
+                <HBox styleClass="page-header">
+                    <children>
+                        <VBox>
+                            <children>
+                                <Label text="Executive Dashboard" styleClass="section-title" />
+                                <Label text="Asset health, crew utilization and contract cadence at a glance." styleClass="section-subtitle" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+                <GridPane styleClass="stats-grid" hgap="16" vgap="16">
+                    <children>
+                        <VBox styleClass="stat-card" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Equipment" styleClass="stat-label" />
+                                <Label fx:id="equipmentCountLabel" text="0" styleClass="stat-value" />
+                                <Label text="Total inventory units available across yards." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="stat-card" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Contractors" styleClass="stat-label" />
+                                <Label fx:id="contractorCountLabel" text="0" styleClass="stat-value" />
+                                <Label text="Active vendors ready to supply workforce." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="stat-card" GridPane.columnIndex="2" GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Contracts" styleClass="stat-label" />
+                                <Label fx:id="contractCountLabel" text="0" styleClass="stat-value" />
+                                <Label text="Agreements currently tracked in the system." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="stat-card" GridPane.columnIndex="3" GridPane.rowIndex="0">
+                            <children>
+                                <Label text="Inspections" styleClass="stat-label" />
+                                <Label fx:id="inspectionCountLabel" text="0" styleClass="stat-value" />
+                                <Label text="Recent quality checks and safety workflows." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                    </children>
+                </GridPane>
+                <HBox spacing="16" styleClass="summary-widgets">
+                    <children>
+                        <VBox styleClass="mini-card">
+                            <children>
+                                <Label text="Performance Overview" styleClass="card-title" />
+                                <Label text="Inspection frequency and equipment uptime are healthy." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="mini-card">
+                            <children>
+                                <Label text="Portfolio Insight" styleClass="card-title" />
+                                <Label text="Top-performing yards and asset categories are visible in real time." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                        <VBox styleClass="mini-card">
+                            <children>
+                                <Label text="Workflow Status" styleClass="card-title" />
+                                <Label text="Ready for quick actions: add equipment, refresh summaries or review contracts." styleClass="card-text" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

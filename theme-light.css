@@ -1,0 +1,116 @@
+﻿.root {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #f4f7fb 0%, #eef2f7 100%);
+    -fx-text-fill: #111827;
+}
+
+.dashboard-root {
+    -fx-background-color: transparent;
+}
+
+.header-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+}
+
+.sidebar {
+    -fx-background-color: rgba(255, 255, 255, 0.98);
+    -fx-border-color: rgba(148, 163, 184, 0.24);
+}
+
+.nav-button {
+    -fx-text-fill: #334155;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(15, 23, 42, 0.05);
+}
+
+.nav-button.active {
+    -fx-background-color: rgba(59, 130, 246, 0.14);
+}
+
+.page-container {
+    -fx-background-color: rgba(255, 255, 255, 0.92);
+}
+
+.form-field,
+.search-field,
+.combo-box,
+.date-picker,
+.text-area {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #d1d5db;
+    -fx-text-fill: #0f172a;
+}
+
+.form-field:focused,
+.search-field:focused,
+.combo-box:focused,
+.date-picker:focused,
+.text-area:focused {
+    -fx-border-color: #3b82f6;
+    -fx-effect: dropshadow(three-pass-box, rgba(59, 130, 246, 0.12), 8, 0, 0, 0);
+}
+
+.top-search-field {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2937;
+}
+
+.secondary-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #1f2937;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1px;
+}
+
+.secondary-button:hover {
+    -fx-opacity: 0.95;
+}
+
+.action-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #2563eb, #4f46e5);
+}
+
+.action-button.delete-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #ef4444, #f97316);
+}
+
+.action-button.refresh-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 0%, #0ea5e9, #22d3ee);
+}
+
+.data-table {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #eef2ff;
+}
+
+.table-view .column-header,
+.table-view .column-header .label {
+    -fx-text-fill: #0f172a;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #bfdbfe;
+}
+
+.stat-card,
+.mini-card,
+.activity-panel {
+    -fx-background-color: linear-gradient(from 0% 0% to 0% 100%, #ffffff, #eef2ff);
+}
+
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<AnchorPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="rentalsystem.controller.EquipmentController" styleClass="content-root">
+    <children>
+        <VBox styleClass="page-container" spacing="18" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <padding>
+                <Insets top="15" right="15" bottom="15" left="15"/>
+            </padding>
+            <children>
+                <HBox styleClass="page-header">
+                    <children>
+                        <VBox>
+                            <children>
+                                <Label text="Equipment Management" styleClass="section-title" />
+                                <Label text="Manage assets, yard assignments, and equipment state with precision." styleClass="section-subtitle" />
+                            </children>
+                        </VBox>
+                    </children>
+                </HBox>
+                <GridPane styleClass="form-grid" hgap="16" vgap="16">
+                    <children>
+                        <Label text="Equipment ID:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                        <TextField fx:id="equipmentIdField" promptText="Equipment ID" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                        <Label text="Yard ID:" styleClass="form-label" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                        <TextField fx:id="yardIdField" promptText="Yard ID" styleClass="form-field" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+
+                        <Label text="Model:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                        <TextField fx:id="modelField" promptText="Model" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                        <Label text="Engine Power:" styleClass="form-label" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                        <TextField fx:id="enginePowerField" promptText="Engine Power" styleClass="form-field" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+                        <Label text="Price / Hour:" styleClass="form-label" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                        <TextField fx:id="pricePerHourField" promptText="Price per Hour" styleClass="form-field" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                        <Label text="Status:" styleClass="form-label" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                        <TextField fx:id="statusField" promptText="Status" styleClass="form-field" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+                    </children>
+                </GridPane>
+                <HBox styleClass="action-bar">
+                    <children>
+                        <Button text="➕ Add" styleClass="action-button" onAction="#handleAddEquipment" />
+                        <Button text="✏️ Update" styleClass="action-button" onAction="#handleUpdateEquipment" />
+                        <Button text="🗑 Delete" styleClass="action-button delete-button" onAction="#handleDeleteEquipment" />
+                        <Button text="🔄 Refresh" styleClass="action-button refresh-button" onAction="#handleRefreshEquipment" />
+                    </children>
+                </HBox>
+                <HBox styleClass="search-row">
+                    <children>
+                        <TextField fx:id="searchField" promptText="Search by ID, model or status" styleClass="search-field" HBox.hgrow="ALWAYS" />
+                        <Button text="🔍 Search" styleClass="action-button" onAction="#handleSearchEquipment" />
+                    </children>
+                </HBox>
+                <TableView fx:id="equipmentTable" styleClass="data-table" prefHeight="320">
+                    <columns>
+                        <TableColumn fx:id="equipmentIdColumn" text="Equipment ID" prefWidth="110" />
+                        <TableColumn fx:id="yardIdColumn" text="Yard ID" prefWidth="100" />
+                        <TableColumn fx:id="modelColumn" text="Model" prefWidth="180" />
+                        <TableColumn fx:id="enginePowerColumn" text="Engine Power" prefWidth="120" />
+                        <TableColumn fx:id="pricePerHourColumn" text="Price / Hour" prefWidth="120" />
+                        <TableColumn fx:id="statusColumn" text="Status" prefWidth="120" />
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>
